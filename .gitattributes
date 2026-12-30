@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+*.png binary
+*.mem linguist-generated=true
+**/test_digits.json linguist-generated=true
+**/model.json linguist-generated=true
+**/augmented.json linguist-generated=true
+**/expected.json linguist-generated=true

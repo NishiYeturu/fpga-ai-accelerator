@@ -1,0 +1,36 @@
+PASS C5 synthetic XADC ramp stride 1 512/512 samples and XOR framing
+PASS C5 synthetic XADC ramp stride 4 512/512 samples and XOR framing
+PASS scope UART at 1 Mbaud group 0
+PASS E1 class 0 10/10 scores, 1656 cycles and LEDs
+PASS C5 internal waveform 1 stride 1 512/512 samples and XOR framing
+PASS scope UART at 1 Mbaud group 1
+PASS C6 source 2 falling at level 2048 rate 0 pre 384 hit at n=416 512/512 samples and XOR framing
+PASS E1 class 1 10/10 scores, 1656 cycles and LEDs
+PASS C5 internal waveform 2 stride 1 512/512 samples and XOR framing
+PASS scope UART at 1 Mbaud group 2
+PASS C6 source 3 rising at level 1472 rate 0 pre 256 hit at n=265 512/512 samples and XOR framing
+PASS E1 class 2 10/10 scores, 1656 cycles and LEDs
+PASS C5 internal waveform 3 stride 1 512/512 samples and XOR framing
+PASS scope UART at 1 Mbaud group 3
+PASS C6 source 4 rising at level 2450 rate 0 pre 384 hit at n=427 512/512 samples and XOR framing
+PASS E1 class 3 10/10 scores, 1656 cycles and LEDs
+PASS C5 internal waveform 4 stride 1 512/512 samples and XOR framing
+PASS scope UART at 1 Mbaud group 4
+PASS bad XOR, source, rate and pixel rejection
+PASS E1 class 0 10/10 scores, 1656 cycles and LEDs
+PASS scope UART at 1 Mbaud group 5
+PASS C6 source 5 rising at level 3072 rate 0 pre 128 hit at n=700 512/512 samples and XOR framing
+PASS C6 source 5 falling at level 1024 rate 0 pre 384 hit at n=712 512/512 samples and XOR framing
+PASS C6 source 5 rising at level 3500 rate 0 pre 256 timeout 512/512 samples and XOR framing
+PASS scope UART at 1 Mbaud group 6
+PASS C6 RX 0x55 rate 0 pre 256 hit 512/512 samples and XOR framing
+PASS C6 RX 0xa6 rate 0 pre 384 hit 512/512 samples and XOR framing
+PASS C6 RX idle rate 0 pre 128 timeout 512/512 samples and XOR framing
+PASS scope UART at 1 Mbaud group 7
+PASS C6 bad checksum, source, rate, edge, precode and level rejection
+PASS C6 source 1 rising at level 2048 rate 0 pre 128 hit at n=128 512/512 samples and XOR framing
+PASS C6 source 1 falling at level 2048 rate 1 pre 256 hit at n=288 512/512 samples and XOR framing
+PASS scope UART at 1 Mbaud group 8
+PASS C6 source 0 rising at level 1085 rate 0 pre 128 hit at n=1023 512/512 samples and XOR framing
+PASS C6 source 0 rising at level 1086 rate 0 pre 128 timeout 512/512 samples and XOR framing
+PASS scope UART at 1 Mbaud group 9

@@ -1,0 +1,14 @@
+PASS class 0 distances 0 0 0
+PASS class 1 distances 1032256 0 0
+PASS class 2 distances 1032256 1 0
+PASS rejected xor
+PASS rejected range
+PASS class 0 distances 0 149740 156677
+PASS class 1 distances 164891 0 214992
+PASS class 2 distances 175994 165231 0
+PASS class 1 distances 211928 156669 162776
+PASS class 2 distances 181536 217545 118401
+PASS class 0 distances 157915 215686 186209
+PASS class 1 distances 64 0 64
+PASS class 0 distances 0 256 256
+PASS GESTURES 11 valid 1 Mbaud transactions, 33 distances, ties, LEDs, bad XOR, range, timeout and reset recovery

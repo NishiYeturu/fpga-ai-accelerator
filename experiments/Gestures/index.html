@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gesture control · Basys 3</title>
+<link rel="stylesheet" href="/style.css">
+<script defer src="/vision.js"></script>
+<script defer src="/app.js"></script>
+</head>
+<body>
+<header>
+  <div class="brand"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="10" fill="#155d49"/><path d="M9 17v5m5-11v13m5-16v17m5-12v8" stroke="#ccfa94" stroke-width="3.5" stroke-linecap="round"/></svg> Gesture control <span>Basys 3</span></div>
+  <div class="connect"><span id="link">CPU preview</span><button id="connect">Connect FPGA</button></div>
+</header>
+<main>
+  <div id="error" role="alert" hidden></div>
+  <div class="layout">
+    <section class="capture panel">
+      <div class="row"><h2><i id="live"></i>Camera</h2><button id="stop" type="button" class="text" hidden>Stop camera</button></div>
+      <div class="viewport">
+        <video id="video" playsinline muted hidden></video>
+        <canvas id="screen" width="800" height="560" aria-label="Mirrored camera view with target square"></canvas>
+        <div id="cover">
+          <svg width="146" height="146" viewBox="0 0 150 150" aria-hidden="true">
+            <g stroke="currentColor" fill="none" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M15 38V16h22m76 0h22v22M15 112v22h22m76 0h22v-22" opacity=".52"/>
+              <path d="M63 117c-2-9-11-15-17-25L34 71q-4-12 8-9l14 15-10-39q-1-11 10-7l10 31-4-37q1-10 11-6l7 40 3-32q3-10 12-4l-1 39 8-23q7-8 12 0l-4 34c0 19-12 29-11 44" fill="#2f5048" />
+              <path d="M57 77q17-2 22 16"/>
+            </g>
+          </svg>
+          <strong>Camera is off</strong><span>Video stays on this computer.</span>
+        </div>
+        <div id="feedback" hidden></div>
+      </div>
+      <div class="under">
+        <label>Target
+          <select id="position" aria-label="Position of camera target">
+            <option value="0">Left</option><option value="1">Center</option><option value="2" selected>Right</option>
+          </select>
+        </label>
+        <div class="signal"><canvas id="grid" width="64" height="64"></canvas><div>8 × 8 input<small id="timing">Waiting for a hand</small></div></div>
+      </div>
+    </section>
+    <section class="right">
+      <div class="panel guide">
+        <div class="row"><span id="step" class="tag">Setup · 1 of 5</span><button class="text" id="reset" hidden>Recalibrate</button></div>
+        <h1 id="title">Start your camera</h1>
+        <p id="help">Choose a still background that contrasts with your hand. You can practice in CPU preview or connect your programmed board.</p>
+        <progress id="bar" value="0" max="1" hidden></progress>
+        <button class="primary" id="go">Start camera</button>
+        <div id="result" role="status" hidden></div>
+      </div>
+      <div class="panel moves">
+        <div class="row"><h2>Media controls</h2><span id="mode">Preview only</span></div>
+        <div class="pose" id="pose0">
+          <div class="symbol"><span>01</span><canvas width="64" height="64" hidden></canvas></div>
+          <div>Open palm<small>Play / pause</small></div>
+          <b>—</b>
+        </div>
+        <div class="pose" id="pose1">
+          <div class="symbol"><span>02</span><canvas width="64" height="64" hidden></canvas></div>
+          <div>Fist<small>Previous track</small></div>
+          <b>—</b>
+        </div>
+        <div class="pose" id="pose2">
+          <div class="symbol"><span>03</span><canvas width="64" height="64" hidden></canvas></div>
+          <div>Peace sign<small>Next track</small></div>
+          <b>—</b>
+        </div>
+        <button id="arm" disabled>Enable media keys</button>
+        <small id="keyHint">Connect your FPGA and finish setup to enable keys.</small>
+      </div>
+    </section>
+  </div>
+  <footer><span>Local camera processing · No photos saved</span><span><kbd>Space</kbd> Capture &nbsp; <kbd>Esc</kbd> Disable keys</span></footer>
+</main>
+</body>
+</html>

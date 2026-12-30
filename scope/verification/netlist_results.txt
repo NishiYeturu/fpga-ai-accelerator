@@ -1,0 +1,119 @@
+engine/fault_q_reg matches fault_weights.mem 608/608 words
+engine/wave_q_reg matches weights.mem 608/608 words
+nets 4064 combinational 1722 state 1420 RAM bit planes 96
+PASS C5 synthetic XADC ramp stride 1 512/512 samples and XOR framing
+PASS C5 synthetic XADC ramp stride 4 512/512 samples and XOR framing
+PASS scope UART at 1 Mbaud group 0
+PASS E1 vector 0 class 0 10/10 scores, 1656 cycles and LEDs
+PASS C5 internal waveform 1 stride 1 512/512 samples and XOR framing
+PASS scope UART at 1 Mbaud group 1
+PASS C6 source 2 falling at level 2048 rate 0 pre 384 hit at n=416 512/512 samples and XOR framing
+PASS E1 vector 1 class 1 10/10 scores, 1656 cycles and LEDs
+PASS C5 internal waveform 2 stride 1 512/512 samples and XOR framing
+PASS scope UART at 1 Mbaud group 2
+PASS C6 source 3 rising at level 1472 rate 0 pre 256 hit at n=265 512/512 samples and XOR framing
+PASS E1 vector 2 class 2 10/10 scores, 1656 cycles and LEDs
+PASS C5 internal waveform 3 stride 1 512/512 samples and XOR framing
+PASS scope UART at 1 Mbaud group 3
+PASS C6 source 4 rising at level 2450 rate 0 pre 384 hit at n=427 512/512 samples and XOR framing
+PASS E1 vector 3 class 3 10/10 scores, 1656 cycles and LEDs
+PASS C5 internal waveform 4 stride 1 512/512 samples and XOR framing
+PASS scope UART at 1 Mbaud group 4
+PASS bad XOR, source, rate and pixel rejection
+PASS E1 vector 0 class 0 10/10 scores, 1656 cycles and LEDs
+PASS scope UART at 1 Mbaud group 5
+PASS C6 source 5 rising at level 3072 rate 0 pre 128 hit at n=700 512/512 samples and XOR framing
+PASS C6 source 5 falling at level 1024 rate 0 pre 384 hit at n=712 512/512 samples and XOR framing
+PASS C6 source 5 rising at level 3500 rate 0 pre 256 timeout 512/512 samples and XOR framing
+PASS scope UART at 1 Mbaud group 6
+PASS C6 RX 0x55 rate 0 pre 256 hit 512/512 samples and XOR framing
+PASS C6 RX 0xa6 rate 0 pre 384 hit 512/512 samples and XOR framing
+PASS C6 RX idle rate 0 pre 128 timeout 512/512 samples and XOR framing
+PASS scope UART at 1 Mbaud group 7
+PASS C6 bad checksum, source, rate, edge, precode and level rejection
+PASS C6 source 1 rising at level 2048 rate 0 pre 128 hit at n=128 512/512 samples and XOR framing
+PASS C6 source 1 falling at level 2048 rate 1 pre 256 hit at n=288 512/512 samples and XOR framing
+PASS scope UART at 1 Mbaud group 8
+PASS C6 source 0 rising at level 1085 rate 0 pre 128 hit at n=1023 512/512 samples and XOR framing
+PASS C6 source 0 rising at level 1086 rate 0 pre 128 timeout 512/512 samples and XOR framing
+PASS scope UART at 1 Mbaud group 9
+PASS C7 case 0 variation 0 512/512 samples, acquisition time and XOR framing
+PASS E2 vector 0 class 0 10/10 scores, 1656 cycles and LEDs
+PASS C7 case 0 variation 1 512/512 samples, acquisition time and XOR framing
+PASS E2 vector 1 class 0 10/10 scores, 1656 cycles and LEDs
+PASS C7 case 0 variation 2 512/512 samples, acquisition time and XOR framing
+PASS E2 vector 2 class 0 10/10 scores, 1656 cycles and LEDs
+PASS C7 case 0 variation 3 512/512 samples, acquisition time and XOR framing
+PASS E2 vector 3 class 0 10/10 scores, 1656 cycles and LEDs
+PASS scope UART at 1 Mbaud group 10
+PASS C7 case 1 variation 0 512/512 samples, acquisition time and XOR framing
+PASS E2 vector 4 class 1 10/10 scores, 1656 cycles and LEDs
+PASS C7 case 1 variation 1 512/512 samples, acquisition time and XOR framing
+PASS E2 vector 5 class 1 10/10 scores, 1656 cycles and LEDs
+PASS C7 case 1 variation 2 512/512 samples, acquisition time and XOR framing
+PASS E2 vector 6 class 1 10/10 scores, 1656 cycles and LEDs
+PASS C7 case 1 variation 3 512/512 samples, acquisition time and XOR framing
+PASS E2 vector 7 class 1 10/10 scores, 1656 cycles and LEDs
+PASS scope UART at 1 Mbaud group 11
+PASS C7 case 2 variation 0 512/512 samples, acquisition time and XOR framing
+PASS E2 vector 8 class 2 10/10 scores, 1656 cycles and LEDs
+PASS C7 case 2 variation 1 512/512 samples, acquisition time and XOR framing
+PASS E2 vector 9 class 2 10/10 scores, 1656 cycles and LEDs
+PASS C7 case 2 variation 2 512/512 samples, acquisition time and XOR framing
+PASS E2 vector 10 class 2 10/10 scores, 1656 cycles and LEDs
+PASS C7 case 2 variation 3 512/512 samples, acquisition time and XOR framing
+PASS E2 vector 11 class 2 10/10 scores, 1656 cycles and LEDs
+PASS scope UART at 1 Mbaud group 12
+PASS C7 case 3 variation 0 512/512 samples, acquisition time and XOR framing
+PASS E2 vector 12 class 3 10/10 scores, 1656 cycles and LEDs
+PASS C7 case 3 variation 1 512/512 samples, acquisition time and XOR framing
+PASS E2 vector 13 class 3 10/10 scores, 1656 cycles and LEDs
+PASS C7 case 3 variation 2 512/512 samples, acquisition time and XOR framing
+PASS E2 vector 14 class 3 10/10 scores, 1656 cycles and LEDs
+PASS C7 case 3 variation 3 512/512 samples, acquisition time and XOR framing
+PASS E2 vector 15 class 3 10/10 scores, 1656 cycles and LEDs
+PASS scope UART at 1 Mbaud group 13
+PASS C7 case 4 variation 0 512/512 samples, acquisition time and XOR framing
+PASS E2 vector 16 class 4 10/10 scores, 1656 cycles and LEDs
+PASS C7 case 4 variation 1 512/512 samples, acquisition time and XOR framing
+PASS E2 vector 17 class 4 10/10 scores, 1656 cycles and LEDs
+PASS C7 case 4 variation 2 512/512 samples, acquisition time and XOR framing
+PASS E2 vector 18 class 4 10/10 scores, 1656 cycles and LEDs
+PASS C7 case 4 variation 3 512/512 samples, acquisition time and XOR framing
+PASS E2 vector 19 class 4 10/10 scores, 1656 cycles and LEDs
+PASS scope UART at 1 Mbaud group 14
+PASS C7 case 5 variation 0 512/512 samples, acquisition time and XOR framing
+PASS E2 vector 20 class 5 10/10 scores, 1656 cycles and LEDs
+PASS C7 case 5 variation 1 512/512 samples, acquisition time and XOR framing
+PASS E2 vector 21 class 5 10/10 scores, 1656 cycles and LEDs
+PASS C7 case 5 variation 2 512/512 samples, acquisition time and XOR framing
+PASS E2 vector 22 class 5 10/10 scores, 1656 cycles and LEDs
+PASS C7 case 5 variation 3 512/512 samples, acquisition time and XOR framing
+PASS E2 vector 23 class 5 10/10 scores, 1656 cycles and LEDs
+PASS scope UART at 1 Mbaud group 15
+PASS C7 case 6 variation 0 512/512 samples, acquisition time and XOR framing
+PASS E2 vector 24 class 0 10/10 scores, 1656 cycles and LEDs
+PASS C7 case 6 variation 1 512/512 samples, acquisition time and XOR framing
+PASS E2 vector 25 class 0 10/10 scores, 1656 cycles and LEDs
+PASS C7 case 6 variation 2 512/512 samples, acquisition time and XOR framing
+PASS E2 vector 26 class 0 10/10 scores, 1656 cycles and LEDs
+PASS C7 case 6 variation 3 512/512 samples, acquisition time and XOR framing
+PASS E2 vector 27 class 0 10/10 scores, 1656 cycles and LEDs
+PASS scope UART at 1 Mbaud group 16
+PASS C7/E2 bad XOR, case, variation and feature rejection
+PASS E2 stress vector 0 class 0 10/10 scores, 1656 cycles and LEDs
+PASS E1 vector 0 class 0 10/10 scores, 1656 cycles and LEDs
+PASS E2 stress vector 1 class 3 10/10 scores, 1656 cycles and LEDs
+PASS E1 vector 1 class 1 10/10 scores, 1656 cycles and LEDs
+PASS E2 stress vector 2 class 3 10/10 scores, 1656 cycles and LEDs
+PASS E1 vector 2 class 2 10/10 scores, 1656 cycles and LEDs
+PASS E2 stress vector 3 class 3 10/10 scores, 1656 cycles and LEDs
+PASS E1 vector 3 class 3 10/10 scores, 1656 cycles and LEDs
+PASS E2 stress vector 4 class 5 10/10 scores, 1656 cycles and LEDs
+PASS E2 stress vector 5 class 3 10/10 scores, 1656 cycles and LEDs
+PASS C7 case 3 variation 2 512/512 samples, acquisition time and XOR framing
+PASS E2 vector 14 class 3 10/10 scores, 1656 cycles and LEDs
+PASS C6 source 1 rising at level 2048 rate 0 pre 128 hit at n=128 512/512 samples and XOR framing
+PASS C5 internal waveform 2 stride 1 512/512 samples and XOR framing
+PASS E1 vector 1 class 1 10/10 scores, 1656 cycles and LEDs
+PASS scope UART at 1 Mbaud group 17

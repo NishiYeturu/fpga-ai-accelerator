@@ -1,0 +1,5 @@
+PASS at byte boundaries, 360 held-out and 8 directed images, 3680 scores, 4 modes, bad XOR, invalid pixel, recovery and cycle LEDs.
+PASS 1 image compact, UART pins, 1Mbaud
+PASS 1 detailed
+PASS 4 compact
+PASS 4 detailed

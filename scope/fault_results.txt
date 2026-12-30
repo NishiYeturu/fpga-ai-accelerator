@@ -1,0 +1,43 @@
+Synthetic signals with known periods. True class by row, prediction by column.
+Class order Normal / Spike / Missing pulse / Excess noise / Clipping / Timing shift
+Training set, 5851 unique quantized inputs
+Correct 6595 / 6600
+[[1100    0    0    0    0    0]
+ [   0 1100    0    0    0    0]
+ [   0    0 1100    0    0    0]
+ [   0    0    0 1100    0    0]
+ [   5    0    0    0 1095    0]
+ [   0    0    0    0    0 1100]]
+ROM export complete
+Test seed 6501 harder False on unseen odd periods
+Correct 2397 / 2400
+[[400   0   0   0   0   0]
+ [  0 400   0   0   0   0]
+ [  0   0 400   0   0   0]
+ [  0   0   0 400   0   0]
+ [  3   0   0   0 397   0]
+ [  0   0   0   0   0 400]]
+Unique vectors absent from all preceding sets
+Correct 2079 / 2081
+[[155   0   0   0   0   0]
+ [  0 398   0   0   0   0]
+ [  0   0 363   0   0   0]
+ [  0   0   0 400   0   0]
+ [  2   0   0   0 368   0]
+ [  0   0   0   0   0 395]]
+Test seed 2631 harder True on unseen odd periods
+Correct 2353 / 2400
+[[399   0   0   0   1   0]
+ [  0 400   0   0   0   0]
+ [  0   0 400   0   0   0]
+ [ 17   0   0 382   1   0]
+ [ 28   0   0   0 372   0]
+ [  0   0   0   0   0 400]]
+Unique vectors absent from all preceding sets
+Correct 2139 / 2186
+[[236   0   0   0   1   0]
+ [  0 399   0   0   0   0]
+ [  0   0 379   0   0   0]
+ [ 17   0   0 382   1   0]
+ [ 28   0   0   0 347   0]
+ [  0   0   0   0   0 396]]

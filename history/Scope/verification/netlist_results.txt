@@ -1,0 +1,13 @@
+PASS bad XOR, source, rate and pixel rejection
+PASS E1 class 0 10/10 scores, 1656 cycles and LEDs
+PASS E1 class 0 10/10 scores, 1656 cycles and LEDs
+PASS C5 internal waveform 1 stride 1 512/512 samples and XOR framing
+PASS E1 class 1 10/10 scores, 1656 cycles and LEDs
+PASS C5 internal waveform 2 stride 1 512/512 samples and XOR framing
+PASS E1 class 2 10/10 scores, 1656 cycles and LEDs
+PASS C5 internal waveform 3 stride 1 512/512 samples and XOR framing
+PASS E1 class 3 10/10 scores, 1656 cycles and LEDs
+PASS C5 internal waveform 4 stride 1 512/512 samples and XOR framing
+PASS C5 synthetic XADC ramp stride 1 512/512 samples and XOR framing
+PASS C5 synthetic XADC ramp stride 4 512/512 samples and XOR framing
+PASS scope UART at 1 Mbaud all cases
