@@ -1,0 +1,47 @@
+# Vivado and simulation outputs
+.Xil/
+build_*/
+*.runs/
+*.cache/
+*.gen/
+*.hw/
+*.sim/
+*.ip_user_files/
+*.jou
+*.log
+*.rpt
+*.wdb
+*.vcd
+*.fst
+*.vvp
+*.bit
+*.bin
+*.dcp
+*.pb
+*.str
+sim_build/
+results.xml
+xsim.dir/
+clockInfo.txt
+dfx_runtime.txt
+test_netlist.v
+
+# Python and local environments
+__pycache__/
+*.py[cod]
+.venv*/
+.pytest_cache/
+retrained*/
+.env
+.env.*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local captures, drawings, and packaging
+*.zip
+*.csv
+!accelerator/latency_trials.csv
+handwriting_*.json
+comparison_*.json
